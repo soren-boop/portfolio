@@ -9,8 +9,8 @@
 }
 
 :root {
-    --primary-color: #6366f1;      /* 主色：靛蓝 */
-    --secondary-color: #ec4899;    /* 副色：粉色 */
+    --primary-color: #0891b2;      /* 主色：蓝绿 */
+    --secondary-color: #06b6d4;    /* 副色：浅蓝绿 */
     --dark-color: #1f2937;         /* 深色背景 */
     --light-color: #f3f4f6;        /* 浅色背景 */
     --text-color: #374151;         /* 文字颜色 */
@@ -82,7 +82,7 @@ body {
    ============================================ */
 
 .hero {
-    background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+    background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
     color: white;
     padding: 100px 20px;
     text-align: center;
@@ -135,9 +135,9 @@ body {
 }
 
 .btn-primary:hover {
-    background-color: #be185d;
+    background-color: #0e7490;
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+    box-shadow: 0 4px 12px rgba(6, 182, 212, 0.3);
 }
 
 /* ============================================
@@ -256,7 +256,7 @@ section h2 {
 
 .project-card:hover {
     border-color: var(--primary-color);
-    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.15);
+    box-shadow: 0 8px 24px rgba(8, 145, 178, 0.15);
     transform: translateY(-5px);
 }
 
@@ -363,7 +363,7 @@ section h2 {
 .contact-form textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.1);
 }
 
 .contact-form textarea {
